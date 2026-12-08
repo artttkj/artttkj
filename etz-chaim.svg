@@ -26,11 +26,6 @@
     <line x1="220" y1="75" x2="130" y2="135" class="hit-base" />
   </g>
   <g>
-    <title>ג (Gimel) · Arcano II — A Sacerdotisa · 1 → 6</title>
-    <line x1="220" y1="75" x2="220" y2="300" class="path-base" />
-    <line x1="220" y1="75" x2="220" y2="300" class="hit-base" />
-  </g>
-  <g>
     <title>ד (Daleth) · Arcano III — A Imperatriz · 2 → 3</title>
     <line x1="310" y1="135" x2="130" y2="135" class="path-base" />
     <line x1="310" y1="135" x2="130" y2="135" class="hit-base" />
@@ -71,11 +66,6 @@
     <line x1="220" y1="300" x2="310" y2="355" class="hit-base" />
   </g>
   <g>
-    <title>ס (Samekh) · Arcano XIV — A Temperança · 6 → 9</title>
-    <line x1="220" y1="300" x2="220" y2="410" class="path-base" />
-    <line x1="220" y1="300" x2="220" y2="410" class="hit-base" />
-  </g>
-  <g>
     <title>ע (Ayin) · Arcano XV — O Diabo · 6 → 8</title>
     <line x1="220" y1="300" x2="130" y2="355" class="path-base" />
     <line x1="220" y1="300" x2="130" y2="355" class="hit-base" />
@@ -108,6 +98,11 @@
     <line x1="220" y1="75" x2="310" y2="135" class="hit" />
   </g>
   <g>
+    <title>ג (Gimel) · Arcano II — A Sacerdotisa · Conhecimento Oculto (1 → 6)</title>
+    <line x1="220" y1="75" x2="220" y2="300" class="path-key" />
+    <line x1="220" y1="75" x2="220" y2="300" class="hit" />
+  </g>
+  <g>
     <title>ז (Zayin) · Arcano VI — Os Enamorados · Arcano de Nascimento (3 → 6)</title>
     <line x1="130" y1="135" x2="220" y2="300" class="path-key" />
     <line x1="130" y1="135" x2="220" y2="300" class="hit" />
@@ -121,6 +116,11 @@
     <title>מ (Mem) · Arcano XII — Maito Martins · Água e Método Mental (5 → 8)</title>
     <line x1="130" y1="245" x2="130" y2="355" class="path-key" />
     <line x1="130" y1="245" x2="130" y2="355" class="hit" />
+  </g>
+  <g>
+    <title>ס (Samekh) · Arcano XIV — A Temperança · Alquimia / Solve et Coagula (6 → 9)</title>
+    <line x1="220" y1="300" x2="220" y2="410" class="path-key" />
+    <line x1="220" y1="300" x2="220" y2="410" class="hit" />
   </g>
   <g>
     <title>צ (Tzaddi) · Arcano XVII — A Estrela · Dia 17 e Visão (7 → 9)</title>
