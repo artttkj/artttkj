@@ -10,15 +10,9 @@
 
 <br>
 
-<sub>AIN SOPH AUR</sub>
-<br>
-✦
-
-<br>
-
 **KETHER**
 <br>
-`ז · VI` &nbsp;&nbsp; **TIPHARETH** &nbsp;&nbsp; `ח · VII`
+`ז · VI` &nbsp;·&nbsp; **TIPHARETH** &nbsp;·&nbsp; `ח · VII`
 <br>
 **YESOD** · ☽ · ♋
 <br>
@@ -31,18 +25,6 @@
 <br>
 
 ──────── ❖ ────────
-
-<br>
-
-**ATZILUTH** &nbsp;·&nbsp; **BRIAH** &nbsp;·&nbsp; **YETZIRAH** &nbsp;·&nbsp; **ASSIAH**
-
-<br>
-
-> *"Kether is in Malkuth, and Malkuth is in Kether."*
-
-<br>
-
-──────── ✦ ────────
 
 <br>
 
