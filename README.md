@@ -10,13 +10,7 @@
 
 <br>
 
-**KETHER**
-<br>
-`ז · VI` &nbsp;·&nbsp; **TIPHARETH** &nbsp;·&nbsp; `ח · VII`
-<br>
-**YESOD** · ☽ · ♋
-<br>
-**MALKUTH** · XIII · IV
+<img src="./etz-chaim.svg" alt="Etz Chaim" width="340" />
 
 <br>
 
@@ -24,10 +18,14 @@
 
 <br>
 
+> *"Kether is in Malkuth, and Malkuth is in Kether."*
+
+<br>
+
 ──────── ❖ ────────
 
 <br>
 
-<sub>XVII · 🜄 · ת · UNIVERSE</sub>
+<sub>△ · XVII · 🜄 · ת · ▽</sub>
 
 </div>
